@@ -1,0 +1,17 @@
+header {
+  background-color: black;
+  height: 90px;
+  border-radius: 10px;
+}
+#header-elements{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+}
+#header-buttons{
+    display: flex;
+    gap: 20px;
+}
+
+

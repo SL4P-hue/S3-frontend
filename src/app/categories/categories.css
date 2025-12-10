@@ -1,0 +1,128 @@
+/*
+button {
+  background: black;
+  color: white;
+  width: 280px;
+  text-align: left;
+}
+.row {
+  background: black;
+  width: 280px;
+  padding-top: 5px;
+  background: black;
+  color: white;
+  margin-top: 10px;
+  border-radius: 5px;
+  text-align: center;
+}
+p{
+  text-align: left;
+  padding-left: 8px;
+}*/
+/* 1. Le parent qui force l'alignement horizontal */
+
+.main-wrapper {
+  display: flex !important;
+  flex-direction: row !important; /* Ligne horizontale */
+  width: 100%;
+  gap: 20px;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+/* LA SIDEBAR (À gauche car elle est première dans le HTML) */
+.sidebar-left {
+  width: 25%; /* 25% de largeur */
+  padding: 20px;
+  background-color: #000000;
+  color: white;
+  min-height: 100vh; /* Optionnel : prend toute la hauteur */
+}
+
+/* LE CONTENU (À droite car il est deuxième dans le HTML) */
+.content-right {
+  width: 75%; /* 75% de largeur */
+  padding: 20px;
+  background-color: #e3f2fd;
+}
+
+/* Le menu sticky */
+.sticky-menu {
+  position: sticky;
+  top: 20px;
+}
+
+/* Grille produits */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+
+.cat-item {
+  cursor: pointer;
+  padding: 5px 0;
+  list-style: none;
+}
+.cat-item:hover {
+  color: #ccc; /* Petit effet au survol */
+}
+/* Style de la carte produit */
+.product-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;       /* Coins arrondis */
+  overflow: hidden;         /* Empêche l'image de dépasser des coins */
+  transition: transform 0.2s;
+  display: flex;
+  flex-direction: column;   /* Empile image et texte verticalement */
+}
+
+.product-card:hover {
+  transform: translateY(-5px); /* Petit effet de soulèvement au survol */
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Style de l'image */
+.product-image {
+  width: 100%;              /* Prend toute la largeur de la carte */
+  height: 200px;            /* Hauteur fixe pour l'uniformité */
+  object-fit: cover;        /* Recadre l'image sans la déformer */
+  border-bottom: 1px solid #eee;
+}
+
+/* Style du contenu sous l'image */
+.card-info {
+  padding: 15px;
+}
+
+.card-info h3 {
+  font-size: 1.1rem;
+  margin: 0 0 10px 0;
+  /* Limiter le titre à 1 ligne avec '...' si trop long */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.price {
+  font-weight: bold;
+  color: #2c3e50;
+  font-size: 1.2rem;
+}
+
+.btn-buy {
+  background-color: #37373c;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.btn-buy:hover {
+  background-color: #0056b3;
+}

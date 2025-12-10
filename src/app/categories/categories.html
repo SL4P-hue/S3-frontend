@@ -1,0 +1,148 @@
+<link
+  href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+  rel="stylesheet"
+/>
+
+<body>
+<div class="main-wrapper">
+
+  <div class="sidebar-left">
+    <div class="sticky-menu">
+      <h3>Catégories</h3>
+      <ul>
+        <li class="cat-item">Toutes</li>
+        <li *ngFor="let cat of categories" class="cat-item">{{ cat.name }}</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="content-right">
+    <h2>Nos Produits</h2>
+
+    <div class="products-grid">
+      <div *ngFor="let p of products" class="product-card">
+
+        <div class="image-container">
+          <img [src]="p.thumbnail" [alt]="p.title">
+        </div>
+
+        <div class="card-info">
+          <h3>{{ p.title }}</h3>
+          <p class="description">{{ p.description }}</p> <div class="price-row">
+          <span class="price">{{ p.price }} $</span>
+          <button class="btn-buy">Voir</button>
+        </div>
+        </div>
+
+      </div>
+    </div>
+
+    <p *ngIf="products.length === 0" style="text-align:center; margin-top: 20px;">
+      Chargement des produits en cours...
+    </p>
+  </div>
+
+</div>
+
+<!--
+<div class="row">
+  <div class="row">
+    <div class="col">
+      <h5>Les pépites EmiShop</h5>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col">
+      <p onclick="alert" style="cursor: pointer;">Livres, BD, Ebooks, Papeterie</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col">
+      <p onclick="alert" style="cursor: pointer;">Billetterie</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col">
+      <p onclick="alert" style="cursor: pointer;">Musique, CD, Vinyles</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col">
+      <p onclick="alert" style="cursor: pointer;">Jeux vidéo, Consoles</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col">
+      <p onclick="alert" style="cursor: pointer;">Films, Séries TV, DVD, Blu-ray</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col">
+      <p onclick="alert" style="cursor: pointer;">Jeux de société, Jouets</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col">
+      <p onclick="alert" style="cursor: pointer;">Informatique, Tablettes</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col">
+      <p onclick="alert" style="cursor: pointer;">Smartphones & Objets connectés</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col">
+      <p onclick="alert" style="cursor: pointer;">Photo, Caméras, Enceintes</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col">
+      <p onclick="alert" style="cursor: pointer;">TV, Vidéo, Home cinéma</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col">
+      <p onclick="alert" style="cursor: pointer;">Mobilité, Sport, Bagagerie</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col">
+      <p onclick="alert" style="cursor: pointer;">Electroménager, Cuisine</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col">
+      <p onclick="alert" style="cursor: pointer;">Beauté, Santé, Forme</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col">
+      <p onclick="alert" style="cursor: pointer;">E-cartes & Coffrets cadeaux</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col">
+      <p onclick="alert" style="cursor: pointer;">Maison connectée, Brico & Jardin</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col">
+      <p onclick="alert" style="cursor: pointer;">Tirages et livres photo</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col">
+      <p onclick="alert" style="cursor: pointer;">Meubles et Décoration</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col">
+      <p onclick="alert" style="cursor: pointer;">Jeux de société, Jouets</p>
+    </div>
+  </div>
+
+</div>
+-->
+
+</body>
