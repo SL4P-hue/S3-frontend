@@ -1,10 +1,15 @@
-
 <div class="searchBox">
 
-  <input class="searchInput"type="text" name="" placeholder="Search">
-  <button class="searchButton" href="#">
+  <input class="searchInput"
+         type="text"
+         placeholder="Rechercher..."
+         [(ngModel)]="searchTerm"
+         (keyup.enter)="onSearch()">
+
+  <button class="searchButton" (click)="onSearch()">
     <i class="material-icons">
-      <img style="height: 10px" src="assets/search.png">
+      <img style="height: 15px; filter: invert(1);" src="assets/search.png" alt="O">
     </i>
   </button>
+
 </div>
